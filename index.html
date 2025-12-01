@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Age Calculator - वय मोजकं</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" role="main" aria-label="Age calculator">
+    <h1>Age Calculator — वय मोजा</h1>
+    <p class="lead">जन्मतारीख निवडा आणि 'Calculate' दाबा — वर्ष, महिने, दिवस आणि एकंदर दिवस मिळतील.</p>
+
+    <div class="row">
+      <div style="flex:1">
+        <label for="dob">जन्म तारीख (DOB)</label>
+        <input id="dob" type="date" />
+      </div>
+      <div style="width:140px">
+        <label for="asOf">ज्यावेळी मोजायचं (ऑप्शनल)</label>
+        <input id="asOf" type="date" />
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="calc" id="calcBtn">Calculate</button>
+      <button class="clear" id="clearBtn">Clear</button>
+      <div style="margin-left:auto;color:var(--muted);font-size:13px">आजची तारीख: <span id="todayLabel"></span></div>
+    </div>
+
+    <div class="result" id="result" aria-live="polite" style="display:none">
+      <div class="values">
+        <div class="pill" id="years">— वर्ष</div>
+        <div class="pill" id="months">— महिने</div>
+        <div class="pill" id="days">— दिवस</div>
+      </div>
+      <div style="text-align:right;font-size:13px;color:var(--muted)">
+        <div id="totalDays">एकूण — दिवस</div>
+      </div>
+    </div>
+
+    <div id="error" class="error" role="alert" style="display:none"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
